@@ -1,0 +1,2 @@
+Built a Diabetes Prediction System using Random Forest and Logistic Regression on the Pima Indians dataset. Performed data preprocessing, EDA, model training, and evaluation achieving ~78% accuracy. Visualized results using Matplotlib and Seaborn.
+Tech: Python · Scikit-learn , Pandas , NumPy , Matplotlib &Seaborn.
